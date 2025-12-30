@@ -1,0 +1,79 @@
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\NeuralNetwork1.exe.config
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\NeuralNetwork1.exe
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\NeuralNetwork1.pdb
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.dll
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Genetic.dll
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.MachineLearning.dll
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.MachineLearning.GPL.dll
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Math.Core.dll
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Math.dll
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Neuro.dll
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Statistics.dll
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.dll
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Imaging.dll
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Math.dll
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Video.DirectShow.dll
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Video.dll
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.xml
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Genetic.xml
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.MachineLearning.xml
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.MachineLearning.GPL.xml
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Math.xml
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Math.Core.xml
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Neuro.xml
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Statistics.xml
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.xml
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Imaging.xml
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Math.xml
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Video.xml
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Video.DirectShow.xml
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.csproj.AssemblyReference.cache
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.csproj.SuggestedBindingRedirects.cache
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.NeuralNetworksStand.resources
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.Properties.Resources.resources
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.csproj.GenerateResource.cache
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.csproj.CoreCompileInputs.cache
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.csproj.CopyComplete
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.exe
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.pdb
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.dll.config
+D:\Documents\Мехмат_учебники_инфа_остальное\4 курс\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.Camera.resources
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.dll.config
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\NeuralNetwork1.exe.config
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\NeuralNetwork1.exe
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\NeuralNetwork1.pdb
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.dll
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Genetic.dll
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.MachineLearning.dll
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.MachineLearning.GPL.dll
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Math.Core.dll
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Math.dll
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Neuro.dll
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Statistics.dll
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.dll
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Imaging.dll
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Math.dll
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Video.DirectShow.dll
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Video.dll
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.xml
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Genetic.xml
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.MachineLearning.xml
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.MachineLearning.GPL.xml
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Math.xml
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Math.Core.xml
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Neuro.xml
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\Accord.Statistics.xml
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.xml
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Imaging.xml
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Math.xml
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Video.xml
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\bin\Debug\AForge.Video.DirectShow.xml
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.csproj.AssemblyReference.cache
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.Camera.resources
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.NeuralNetworksStand.resources
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.Properties.Resources.resources
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.csproj.GenerateResource.cache
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.csproj.CoreCompileInputs.cache
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.csproj.CopyComplete
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.exe
+D:\Маргарита 4 курс\Интел системы (экз)\Интел системы (экз)\Практика_ИС\Lab_8\NeuralClass\NeuralNetwork1\obj\Debug\NeuralNetwork1.pdb
